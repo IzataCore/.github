@@ -28,13 +28,6 @@ A **IzataCore** desenvolve o **Pulix**, plataforma modular de gestão empresaria
 | **Pulix Security** | Monitoramento e conformidade de segurança |
 | **Pulix ProspectFlow** | Automação de prospecção e vendas |
 
-## Stack
-
-![Python](https://img.shields.io/badge/Python-0D1B2A?style=flat-square&logo=python&logoColor=2163FF)
-![Docker](https://img.shields.io/badge/Docker-0D1B2A?style=flat-square&logo=docker&logoColor=2163FF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1B2A?style=flat-square&logo=postgresql&logoColor=2163FF)
-![Nginx](https://img.shields.io/badge/Nginx-0D1B2A?style=flat-square&logo=nginx&logoColor=2163FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1B2A?style=flat-square&logo=fastapi&logoColor=2163FF)
 
 ---
 
