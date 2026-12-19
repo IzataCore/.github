@@ -40,6 +40,6 @@ A **IzataCore** desenvolve o **Pulix**, plataforma modular de gestão empresaria
 
 <div align="center">
 
-🌐 [izatacore.com](https://www.izatacore.com) · ✉️ [suporte@izatacore.com](mailto:suporte@izatacore.com) · 📍 Brasil
+🌐 [izatacore.com](https://www.izatacore.com) · ✉️ [suporte@izatacore.com](mailto:suporte@izatacore.com) · 📍 Porto Alegre, Brasil
 
 </div>
