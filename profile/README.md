@@ -2,7 +2,7 @@
 
 <img src="https://img.shields.io/badge/IzataCore-Pulix-2163FF?style=for-the-badge&labelColor=0D1B2A" alt="IzataCore · Pulix" height="48" />
 
-### Plataforma de gestão inteligente para saúde, operações e conformidade
+### Plataforma de gestão inteligente para operações, meio ambiente e conformidade
 
 <a href="https://www.izatacore.com"><img src="https://img.shields.io/badge/site-izatacore.com-2163FF?style=flat-square&labelColor=0D1B2A" alt="Site" /></a>
 <a href="mailto:suporte@izatacore.com"><img src="https://img.shields.io/badge/suporte-suporte%40izatacore.com-2163FF?style=flat-square&labelColor=0D1B2A" alt="Suporte" /></a>
@@ -14,14 +14,14 @@
 
 ## Sobre
 
-A **IzataCore** desenvolve o **Pulix**: uma plataforma modular que cobre CRM, gestão laboratorial, automação de documentos, inteligência artificial, rastreamento e conformidade documental. Cada módulo funciona sozinho ou integrado aos demais, com acesso centralizado (SSO) e isolamento por empresa.
+A **IzataCore** desenvolve o **Pulix**: uma plataforma modular que cobre CRM, gestão laboratorial ambiental, automação de documentos, inteligência artificial, rastreamento e conformidade documental. Cada módulo funciona sozinho ou integrado aos demais, com acesso centralizado (SSO) e isolamento por empresa.
 
 ## Produtos Pulix
 
 | Produto | Descrição |
 | --- | --- |
-| **Pulix CRM** | CRM e ERP para saúde e clínicas |
-| **Pulix Lab** | Gestão laboratorial e ambiental |
+| **Pulix CRM** | CRM e gestão comercial |
+| **Pulix Lab** | Gestão laboratorial ambiental |
 | **Pulix Agent** | IA conversacional multi-tenant |
 | **Pulix ETL** | Extração e processamento de documentos com IA |
 | **Pulix Archive** | Gestão documental por empresa |
