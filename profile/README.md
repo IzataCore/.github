@@ -5,7 +5,7 @@
 ### Soluções de gestão inteligente para operações, meio ambiente e conformidade
 
 <a href="https://www.izatacore.com"><img src="https://img.shields.io/badge/site-izatacore.com-2163FF?style=flat-square&labelColor=0D1B2A" alt="Site" /></a>
-<a href="mailto:suporte@izatacore.com"><img src="https://img.shields.io/badge/contato-suporte%40izatacore.com-2163FF?style=flat-square&labelColor=0D1B2A" alt="Contato" /></a>
+<a href="mailto:contato@izatacore.com"><img src="https://img.shields.io/badge/contato-suporte%40izatacore.com-2163FF?style=flat-square&labelColor=0D1B2A" alt="Contato" /></a>
 <img src="https://img.shields.io/badge/Brasil-0D1B2A?style=flat-square" alt="Brasil" />
 
 </div>
@@ -40,6 +40,6 @@ A **IzataCore** desenvolve o **Pulix**, plataforma modular de gestão empresaria
 
 <div align="center">
 
-🌐 [izatacore.com](https://www.izatacore.com) · ✉️ [suporte@izatacore.com](mailto:suporte@izatacore.com) · 📍 Porto Alegre, Brasil
+🌐 [izatacore.com](https://www.izatacore.com) · ✉️ [contato@izatacore.com](mailto:contato@izatacore.com) · 📍 Porto Alegre, Brasil
 
 </div>
